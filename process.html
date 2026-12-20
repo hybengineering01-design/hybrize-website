@@ -13,114 +13,91 @@
 <meta property="og:image" content="https://hybrizedesign.com/assets/manfield-front.jpg">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&amp;family=Source+Serif+4:opsz,wght@8..60,400&amp;family=Source+Code+Pro:wght@400&amp;display=swap">
-<style>
-body{margin:0;background:#FFFFFF}
-a{color:#141414;text-decoration:none}a:hover{color:#000}
-.marble{background-color:#111;background-image:linear-gradient(118deg,transparent 46%,rgba(255,255,255,.10) 47%,transparent 48.5%),linear-gradient(64deg,transparent 30%,rgba(255,255,255,.06) 31%,transparent 33%),linear-gradient(152deg,transparent 70%,rgba(255,255,255,.08) 70.6%,transparent 72%),radial-gradient(ellipse at 20% 30%,#262626 0%,#111 60%)}
-.marble a{color:#FFFFFF}.marble a:hover{color:#D8D8D8}
-</style>
-<style>*{box-sizing:border-box} img{max-width:100%} @media (max-width:700px){header nav{gap:16px!important;font-size:14px!important} header nav a[href*="hybeng"]{padding-left:0!important;border-left:0!important}} @media (max-width:480px){section div:not(:only-child)>figure,section div:not(:only-child)>figure>div{width:min(210px,calc((100vw - 50px)/2))!important}}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Source+Code+Pro:wght@400&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css?v=1">
+<script>document.documentElement.classList.add('js')</script>
+<script defer src="assets/site.js?v=1"></script>
 </head>
 <body>
-
-<div style="background: #FFFFFF; color: #141414; font-family: 'Source Serif 4', Georgia, serif">
-
-  <header class="marble">
-    <div style="max-width: 1360px; margin: 0 auto; padding: 26px clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
-      <a href="index.html" aria-label="Hybrize home" style="display: flex; align-items: center; gap: 14px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 21px; letter-spacing: 0.16em"><img src="assets/logo.png" alt="" style="height: 46px; width: auto; display: block"><span style="white-space: nowrap">HYBRIZE DESIGN</span></a>
-      <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px; font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 15px; letter-spacing: 0.04em">
-        <a href="projects.html">Projects</a>
-        <a href="process.html" style="border-bottom: 1px solid #FFFFFF">Process</a>
-        <a href="team.html">Team</a>
-        <a href="journal.html">Journal</a>
-        <a href="https://hybeng.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 6px; padding-left: 30px; border-left: 1px solid rgba(255,255,255,0.35)">HYB Engineering <span aria-hidden="true">↗</span></a>
-        <a href="start-a-project.html" style="border: 1px solid #FFFFFF; padding: 11px 18px; font-weight: 400">Start a Project</a>
-      </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top marble">
+  <div class="shell">
+    <a class="brand" href="index.html" aria-label="Hybrize Design home"><img src="assets/img/logo-120.webp" width="30" height="46" alt=""><span>HYBRIZE DESIGN</span></a>
+    <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="projects.html">Projects</a>
+      <a href="process.html" aria-current="page">Process</a>
+      <a href="team.html">Team</a>
+      <a href="journal.html">Journal</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a class="ext" href="https://hybeng.com" target="_blank" rel="noopener">HYB Engineering <span aria-hidden="true">↗</span></a>
+      <a class="btn" href="start-a-project.html">Start a Project</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="shell intro">
+  <p class="label">Process</p>
+  <div><h1>From discovery to handover</h1><p class="lead">How Hybrize Design takes a project from discovery through design, engineering, permit, build and handover.</p></div>
+</section>
+<section class="shell sec">
+  <ol class="steps">
+    <li class="step">
+      <figure class="media"><div class="frame r11 sheet" data-m="draw"><img src="assets/img/stormwater-lot-plan-800.webp" srcset="assets/img/stormwater-lot-plan-480.webp 480w, assets/img/stormwater-lot-plan-800.webp 800w, assets/img/stormwater-lot-plan-1200.webp 1200w" sizes="(max-width:800px) 80vw, 36vw" width="1600" height="2000" alt="Simplified lot plan showing the buildings, hard surfaces and drainage on a four-unit infill site" loading="lazy" decoding="async"></div><figcaption>Four-unit infill, Calgary: simplified lot plan</figcaption></figure>
+      <div><h2>Discovery</h2>
+        <p>Every project starts on site. Before a single line is drawn, we walk the property and look at the zoning, setbacks, grades and neighbours. <strong>We listen to what you want to build and how you want to live in it.</strong></p>
+        <p>Then we agree on scope and fee before design begins, so you know exactly what you are getting and what it costs.</p></div>
+      <span class="no" aria-hidden="true">01</span>
+    </li>
+    <li class="step">
+      <figure class="media"><div class="frame r45" data-m="open"><img src="assets/img/manfield-corner-1440.webp" srcset="assets/img/manfield-corner-640.webp 640w, assets/img/manfield-corner-960.webp 960w, assets/img/manfield-corner-1440.webp 1440w, assets/img/manfield-corner-1920.webp 1920w" sizes="(max-width:800px) 140vw, 70vw" width="2400" height="1838" alt="Rendering of the Manfield House from below: a deep timber-lined roof sweeping over a full-height glass corner, among pines" loading="lazy" decoding="async" style="--pos:34% 50%"></div><figcaption>Manfield House: rendering</figcaption></figure>
+      <div><h2>Design</h2>
+        <p>We draw plans, elevations and renderings with the structure already in mind. <strong>Nothing is designed that can't be engineered and built</strong>, so nothing has to be redesigned later.</p>
+        <p>You see your project in 3D early, and we refine it together until it feels right.</p></div>
+      <span class="no" aria-hidden="true">02</span>
+    </li>
+    <li class="step">
+      <figure class="media"><div class="frame r11 sheet" data-m="draw"><img src="assets/img/sill-anchorage-detail-800.webp" srcset="assets/img/sill-anchorage-detail-480.webp 480w, assets/img/sill-anchorage-detail-800.webp 800w, assets/img/sill-anchorage-detail-1200.webp 1200w" sizes="(max-width:800px) 80vw, 36vw" width="1600" height="2000" alt="Section drawing of a typical sill anchorage, where a wood-framed wall meets its concrete foundation" loading="lazy" decoding="async"></div><figcaption>Typical sill anchorage, for illustration only</figcaption></figure>
+      <div><h2>Engineering</h2>
+        <p>Structural and civil engineering happen alongside the design, not after it. <strong>The P.Eng. who designs your structure is the one who stamps it</strong>, registered with APEGA in Alberta and EGBC in British Columbia.</p>
+        <p>Beams, foundations, retaining walls, grading and drainage are worked out as one package.</p></div>
+      <span class="no" aria-hidden="true">03</span>
+    </li>
+    <li class="step">
+      <figure class="media"><div class="frame r11 sheet" data-m="draw"><img src="assets/img/daycare-plan-800.webp" srcset="assets/img/daycare-plan-480.webp 480w, assets/img/daycare-plan-800.webp 800w, assets/img/daycare-plan-1200.webp 1200w" sizes="(max-width:800px) 80vw, 36vw" width="1520" height="1920" alt="Floor plan of a basement home daycare with a new exterior entrance" loading="lazy" decoding="async"></div><figcaption>Basement home daycare: floor plan</figcaption></figure>
+      <div><h2>Permit</h2>
+        <p>We prepare one coordinated drawing set and submit it to the city. <strong>You get one point of contact for every city comment</strong> until the permit is issued.</p>
+        <p>We work across Calgary, Edmonton and Metro Vancouver, and know what each of them asks for.</p></div>
+      <span class="no" aria-hidden="true">04</span>
+    </li>
+    <li class="step">
+      <div class="media numeral" aria-hidden="true">5</div>
+      <div><h2>Build</h2>
+        <p>Foundations, framing and finishes are built by our team and trusted trades. <strong>The engineer who designed the structure reviews it on site</strong>, at the footings, the framing and every stage that matters.</p>
+        <p>Construction photos from every project end up in our Journal.</p></div>
+      <span class="no" aria-hidden="true">05</span>
+    </li>
+    <li class="step">
+      <div class="media numeral" aria-hidden="true">6</div>
+      <div><h2>Handover</h2>
+        <p>Final inspections, occupancy and a walkthrough of your finished space. <strong>One team answers for the whole project, from first sketch to final inspection.</strong></p>
+        <p>You receive the final drawings for your records.</p></div>
+      <span class="no" aria-hidden="true">06</span>
+    </li>
+  </ol>
+</section>
+</main>
+<footer class="foot marble">
+  <div class="shell">
+    <div class="ask-row">
+      <p>Have a project in mind?</p>
+      <a class="btn" href="start-a-project.html">Start a Project</a>
     </div>
-  </header>
-
-  <section style="max-width: 1440px; margin: 0 auto; padding: 96px clamp(16px, 3vw, 44px) 40px">
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 40px 56px">
-      <div style="display: flex; gap: 14px; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 740px; background: #EFEEEA">Site photo</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div></div>
-      <div style="flex: 0 1 440px; display: flex; flex-direction: column; gap: 14px">
-        <h2 style="margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.25; white-space: pre-line">—
-Discovery</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">Every project starts on site. Before a single line is drawn, we walk the property and look at the zoning, setbacks, grades and neighbours. <strong>We listen to what you want to build and how you want to live in it.</strong></p>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">Then we agree on scope and fee before design begins, so you know exactly what you are getting and what it costs.</p>
-      </div>
+    <div class="fine ln" data-m="rule">
+      <span>© 2026 Hybrize Design Inc. · Alberta + British Columbia</span>
+      <span><a href="mailto:info@hybrizedesign.com">info@hybrizedesign.com</a><a href="tel:+14037966376">+1 (403) 796-6376</a></span>
     </div>
-  </section>
-  <section style="max-width: 1440px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 44px) 40px">
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 40px 56px">
-      <div style="flex: 0 1 440px; display: flex; flex-direction: column; gap: 14px">
-        <h2 style="margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.25; white-space: pre-line">—
-Design</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">We draw plans, elevations and renderings with the structure already in mind. <strong>Nothing is designed that can't be engineered and built</strong>, so nothing has to be redesigned later.</p>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">You see your project in 3D early, and we refine it together until it feels right.</p>
-      </div>
-      <div style="display: flex; gap: 14px; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 420px; background: #EFEEEA">Rendering</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 200px; background: #EFEEEA">Sketch</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div></div>
-    </div>
-  </section>
-  <section style="max-width: 1440px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 44px) 40px">
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 40px 56px">
-      <div style="display: flex; gap: 14px; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 200px; background: #EFEEEA">Detail drawing</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 640px; background: #EFEEEA">Structural model</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div></div>
-      <div style="flex: 0 1 440px; display: flex; flex-direction: column; gap: 14px">
-        <h2 style="margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.25; white-space: pre-line">—
-Engineering</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">Structural and civil engineering happen alongside the design, not after it. <strong>The P.Eng. who designs your structure is the one who stamps it</strong>, registered with APEGA in Alberta and EGBC in British Columbia.</p>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">Beams, foundations, retaining walls, grading and drainage are worked out as one package.</p>
-      </div>
-    </div>
-  </section>
-  <section style="max-width: 1440px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 44px) 40px">
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 40px 56px">
-      <div style="flex: 0 1 440px; display: flex; flex-direction: column; gap: 14px">
-        <h2 style="margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.25; white-space: pre-line">—
-Permit</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">We prepare one coordinated drawing set and submit it to the city. <strong>You get one point of contact for every city comment</strong> until the permit is issued.</p>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">We work across Calgary, Edmonton and Metro Vancouver, and know what each of them asks for.</p>
-      </div>
-      <div style="display: flex; gap: 14px; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 700px; background: #EFEEEA">Permit drawings</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div></div>
-    </div>
-  </section>
-  <section style="max-width: 1440px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 44px) 40px">
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 40px 56px">
-      <div style="display: flex; gap: 14px; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 640px; background: #EFEEEA">Construction photo</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 200px; background: #EFEEEA">Site detail</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div></div>
-      <div style="flex: 0 1 440px; display: flex; flex-direction: column; gap: 14px">
-        <h2 style="margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.25; white-space: pre-line">—
-Build</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">Foundations, framing and finishes are built by our team and trusted trades. <strong>The engineer who designed the structure reviews it on site</strong>, at the footings, the framing and every stage that matters.</p>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">Construction photos from every project end up in our Journal.</p>
-      </div>
-    </div>
-  </section>
-  <section style="max-width: 1440px; margin: 0 auto; padding: 40px clamp(16px, 3vw, 44px) 40px">
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 40px 56px">
-      <div style="flex: 0 1 440px; display: flex; flex-direction: column; gap: 14px">
-        <h2 style="margin: 0 0 4px; font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 26px; line-height: 1.25; white-space: pre-line">—
-Handover</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">Final inspections, occupancy and a walkthrough of your finished space. <strong>One team answers for the whole project, from first sketch to final inspection.</strong></p>
-        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #1E1E1C">You receive the final drawings for your records.</p>
-      </div>
-      <div style="display: flex; gap: 14px; align-items: flex-start"><div style="display: flex; flex-direction: column; gap: 14px"><figure style="margin: 0; width: 210px; display: flex; flex-direction: column; gap: 8px"><div style="width: 210px; height: 520px; background: #EFEEEA">Finished project</div><figcaption style="font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.4; color: #6A6863">[Caption: the project and what the photo shows]</figcaption></figure></div></div>
-    </div>
-  </section>
-  <div style="height: 100px"></div>
-
-  <footer class="marble">
-    <div style="max-width: 1360px; margin: 0 auto; padding: 96px clamp(16px, 4vw, 40px) 40px; display: flex; flex-direction: column; gap: 80px; color: #FFFFFF">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
-        <p style="margin: 0; font-family: 'Outfit', sans-serif; font-weight: 300; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.15">Have a project in mind?</p>
-        <a href="start-a-project.html" style="font-family: 'Outfit', sans-serif; font-size: 15px; border: 1px solid #FFFFFF; padding: 14px 26px">Start a Project</a>
-      </div>
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-family: 'Source Code Pro', monospace; font-size: 11px; letter-spacing: 0.12em; color: #C9C9C9">
-        <span>HYBRIZE DESIGN INC. · ALBERTA + BRITISH COLUMBIA</span>
-        <span><a href="mailto:info@hybrizedesign.com">INFO@HYBRIZEDESIGN.COM</a> · <a href="tel:+14037966376">+1 (403) 796-6376</a> · <a href="#">INSTAGRAM</a> · <a href="#">LINKEDIN</a></span>
-      </div>
-    </div>
-  </footer>
-</div>
-
+  </div>
+</footer>
 </body>
 </html>
