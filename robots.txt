@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hybrizedesign.com/sitemap.xml
