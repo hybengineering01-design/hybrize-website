@@ -294,3 +294,8 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px;align-content:star
 .index li:last-child{border-bottom:1px solid var(--line)}
 .foot.short{padding-top:56px}
 @media (max-width:800px){.hero.bare{height:105vw}}
+
+/* project story pages */
+.prose.story{padding-block:clamp(56px,7vw,112px)}
+.prose.story h2{padding-top:0}
+.prose strong{font:500 .94em/1 var(--sans);color:var(--ink)}
