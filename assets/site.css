@@ -393,3 +393,13 @@ body{font-weight:400}
 .lead-text .data{font-weight:400}
 .numeral{font-weight:600}
 @media (max-width:560px){.prose{font-size:17px}}
+
+/* Homepage button, tighter spacing, darker small text */
+:root{--mute:#55534E;--gap:clamp(80px,8.5vw,140px)}
+.label{font-size:13px;letter-spacing:.1em}
+.foot{padding-top:clamp(16px,2vw,32px)}
+.hero .lead{flex:1 1 480px;display:flex;flex-direction:column;align-items:flex-start;gap:clamp(20px,2vw,30px)}
+.hero .lead h1{flex:none}
+.hero .btn{color:#fff;border-color:#fff}
+@media (hover:hover){.hero .btn:hover{background:#fff;color:var(--ink)}}
+@media (max-width:480px){.foot .fine .links{flex-direction:column;align-items:flex-start}.foot .fine .links a+a::before{content:none}}
