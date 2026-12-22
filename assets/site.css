@@ -403,3 +403,4 @@ body{font-weight:400}
 .hero .btn{color:#fff;border-color:#fff}
 @media (hover:hover){.hero .btn:hover{background:#fff;color:var(--ink)}}
 @media (max-width:480px){.foot .fine .links{flex-direction:column;align-items:flex-start}.foot .fine .links a+a::before{content:none}}
+.prose.story p+h2{margin-top:2em}
