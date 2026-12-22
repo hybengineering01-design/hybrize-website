@@ -369,5 +369,5 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px;align-content:star
 .side .frame,.side .cap{grid-column:2}
 @media (max-width:800px){.side{grid-template-columns:minmax(0,1fr)}.side .frame,.side .cap{grid-column:1}}
 /* Brand name stacked on two lines */
-.brand .word{display:flex;flex-direction:column;font:600 21px/1 var(--sans);letter-spacing:.01em;gap:1px}
-@media (max-width:960px){.brand .word{font-size:18px}}
+.brand .word{display:flex;flex-direction:column;font:600 19px/1.05 var(--sans);letter-spacing:.14em;gap:2px}
+@media (max-width:960px){.brand .word{font-size:16px}}
