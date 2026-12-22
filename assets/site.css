@@ -2,7 +2,7 @@
 :root{
   --ink:#141414;--body:#3A3935;--mute:#6A6863;--line:#DDDBD6;--paper:#F3F2EE;
   --gut:clamp(20px,4vw,56px);--gap:clamp(96px,11vw,184px);
-  --serif:'Source Serif 4',Georgia,serif;--sans:'Outfit',sans-serif;--mono:'Source Code Pro',monospace;
+  --serif:'Outfit',sans-serif;--sans:'Outfit',sans-serif;--mono:'Source Code Pro',monospace;
   --settle:cubic-bezier(.22,.8,.24,1);--draw:cubic-bezier(.65,0,.35,1)
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -384,3 +384,12 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px;align-content:star
 /* Project grid: name and status at the bottom of each tile */
 .grid-p .frame::after{inset:auto 0 0;height:50%;background:linear-gradient(transparent,rgba(0,0,0,.55))}
 .grid-p .cap{top:auto;bottom:0;padding:22px}
+/* Sans-serif everywhere: no serif text on the site (Kamna) */
+body{font-weight:400}
+.prose,.prose.story{font-size:18px;line-height:1.75}
+.prose.lede{font-size:clamp(19px,1.5vw,22px);font-weight:400}
+.prose strong{font:600 1em/1 var(--sans)}
+.intro .lead,.start .lead,.sheet-head p,.founder p,.facts p,.feature p,.step p,.plain p,.prose{font-weight:400}
+.lead-text .data{font-weight:400}
+.numeral{font-weight:600}
+@media (max-width:560px){.prose{font-size:17px}}
