@@ -415,7 +415,7 @@ body{font-weight:400}
    .nopic = no pictures yet; swap in a normal .card when they arrive. */
 .work .grid-p{grid-template-columns:repeat(6,minmax(0,1fr))}
 .work .grid-p>.card{grid-column:span 2}
-.work .grid-p>.card .frame{aspect-ratio:4/3}
+.work .grid-p>.card .frame{aspect-ratio:2454/1574}
 .work .grid-p>.card:nth-child(-n+4),.work.filtered .grid-p>.card{grid-column:span 3}
 .grid-p .nopic .frame{background:#ececea}
 .grid-p .nopic .frame::after{content:none}
@@ -425,14 +425,20 @@ body{font-weight:400}
   .work .grid-p>.card.card.card{grid-column:span 3}
   .work .grid-p>.card.card .frame{aspect-ratio:3/4}
   .work .grid-p>.nopic.card.card .frame{aspect-ratio:1}
+  .work:not(.filtered):not(.picks) .grid-p>.nopic.card.card.card:last-child{grid-column:1/-1}
+  .work:not(.filtered):not(.picks) .grid-p>.nopic.card.card:last-child .frame{aspect-ratio:2/1}
 }
 @media (max-width:480px){
   .work .grid-p>.card.card.card:not(.nopic){grid-column:1/-1}
   .work .grid-p>.card.card:not(.nopic) .frame{aspect-ratio:4/5}
   .grid-p .nopic .cap{padding:16px}
-  .work:not(.filtered):not(.picks) .grid-p>.nopic.card.card.card:last-child{grid-column:1/-1}
-  .work:not(.filtered):not(.picks) .grid-p>.nopic.card.card:last-child .frame{aspect-ratio:2/1}
 }
+/* .board = labelled board: always shown whole, full row on small screens */
+@media (max-width:800px){
+  .work .grid-p>.board.card.card.card,.work.picks .grid-p>.card.card.card:first-child{grid-column:1/-1}
+  .work .grid-p>.board.card.card.card .frame{aspect-ratio:2454/1574}
+}
+@media (min-width:481px) and (max-width:800px){.work.picks .grid-p>.card.card:first-child .frame{aspect-ratio:4/3}}
 .work.picks .grid-p{padding-bottom:0}
 /* Whole pictures stay whole: no opening crop or zoom while scrolling */
 .wide.full,.wide.full img{animation:none!important}
