@@ -411,8 +411,13 @@ body{font-weight:400}
 @media (hover:hover){.index a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}}
 @media (max-width:800px){.plain-lead{padding-top:36px}}
 
-/* Four pictured projects: two even rows */
+/* Four pictured projects: two even rows. Five: two above three */
 @media (min-width:801px){
   .work:not(.filtered) .grid-p:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
   .work:not(.filtered) .grid-p:has(>:nth-child(4):last-child)>* .frame{aspect-ratio:4/3}
+  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}
+  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>*{grid-column:span 2}
+  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>:nth-child(-n+2){grid-column:span 3}
+  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>* .frame{aspect-ratio:1}
+  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>:nth-child(-n+2) .frame{aspect-ratio:4/3}
 }
