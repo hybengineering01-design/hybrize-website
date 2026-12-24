@@ -434,3 +434,5 @@ body{font-weight:400}
   .work:not(.filtered):not(.picks) .grid-p>.nopic.card.card:last-child .frame{aspect-ratio:2/1}
 }
 .work.picks .grid-p{padding-bottom:0}
+/* Whole pictures stay whole: no opening crop or zoom while scrolling */
+.wide.full,.wide.full img{animation:none!important}
