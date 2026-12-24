@@ -411,13 +411,25 @@ body{font-weight:400}
 @media (hover:hover){.index a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}}
 @media (max-width:800px){.plain-lead{padding-top:36px}}
 
-/* Four pictured projects: two even rows. Five: two above three */
-@media (min-width:801px){
-  .work:not(.filtered) .grid-p:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
-  .work:not(.filtered) .grid-p:has(>:nth-child(4):last-child)>* .frame{aspect-ratio:4/3}
-  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}
-  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>*{grid-column:span 2}
-  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>:nth-child(-n+2){grid-column:span 3}
-  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>* .frame{aspect-ratio:1}
-  .work:not(.filtered) .grid-p:has(>:nth-child(5):last-child)>:nth-child(-n+2) .frame{aspect-ratio:4/3}
+/* Projects page: every project is a tile. Four large, then rows of three.
+   .nopic = no pictures yet; swap in a normal .card when they arrive. */
+.work .grid-p{grid-template-columns:repeat(6,minmax(0,1fr))}
+.work .grid-p>.card{grid-column:span 2}
+.work .grid-p>.card .frame{aspect-ratio:4/3}
+.work .grid-p>.card:nth-child(-n+4),.work.filtered .grid-p>.card{grid-column:span 3}
+.grid-p .nopic .frame{background:#ececea}
+.grid-p .nopic .frame::after{content:none}
+.grid-p .nopic .cap{color:#111}
+.grid-p .nopic .cap small{color:#555}
+@media (max-width:800px){
+  .work .grid-p>.card.card.card{grid-column:span 3}
+  .work .grid-p>.card.card .frame{aspect-ratio:3/4}
+  .work .grid-p>.nopic.card.card .frame{aspect-ratio:1}
+}
+@media (max-width:480px){
+  .work .grid-p>.card.card.card:not(.nopic){grid-column:1/-1}
+  .work .grid-p>.card.card:not(.nopic) .frame{aspect-ratio:4/5}
+  .grid-p .nopic .cap{padding:16px}
+  .work:not(.filtered) .grid-p>.nopic.card.card.card:last-child{grid-column:1/-1}
+  .work:not(.filtered) .grid-p>.nopic.card.card:last-child .frame{aspect-ratio:2/1}
 }
