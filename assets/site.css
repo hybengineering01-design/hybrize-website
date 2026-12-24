@@ -430,6 +430,7 @@ body{font-weight:400}
   .work .grid-p>.card.card.card:not(.nopic){grid-column:1/-1}
   .work .grid-p>.card.card:not(.nopic) .frame{aspect-ratio:4/5}
   .grid-p .nopic .cap{padding:16px}
-  .work:not(.filtered) .grid-p>.nopic.card.card.card:last-child{grid-column:1/-1}
-  .work:not(.filtered) .grid-p>.nopic.card.card:last-child .frame{aspect-ratio:2/1}
+  .work:not(.filtered):not(.picks) .grid-p>.nopic.card.card.card:last-child{grid-column:1/-1}
+  .work:not(.filtered):not(.picks) .grid-p>.nopic.card.card:last-child .frame{aspect-ratio:2/1}
 }
+.work.picks .grid-p{padding-bottom:0}
