@@ -410,3 +410,9 @@ body{font-weight:400}
 .index a{color:inherit;text-decoration:none}
 @media (hover:hover){.index a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}}
 @media (max-width:800px){.plain-lead{padding-top:36px}}
+
+/* Four pictured projects: two even rows */
+@media (min-width:801px){
+  .work:not(.filtered) .grid-p:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work:not(.filtered) .grid-p:has(>:nth-child(4):last-child)>* .frame{aspect-ratio:4/3}
+}
